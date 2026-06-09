@@ -55,7 +55,7 @@ That's it. No configuration files. No code. It just works.
 
 | Resource | Operations |
 |----------|------------|
-| Default | GET request the current time based on the ip of the request. note: this is a "best guess" obtained from open-source data., GET request the current time based on the ip of the request. note: this is a "best guess" obtained from open-source data., GET a listing of all timezones., GET a listing of all timezones. |
+| Default | Get request the current time based on the ip of the request note this is a best guess obtained from opensource data, Get request the current time based on the ip of the request note this is a best guess obtained from opensource data, Get a listing of all timezones, Get a listing of all timezones |
 
 ---
 
